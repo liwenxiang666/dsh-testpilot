@@ -1,0 +1,234 @@
+/* Keep the project figures, uncovered ranking and table on the same grid as the Web overview. */
+.wo.wo-coverage {
+  padding-right: 4px;
+  --ink: #141920;
+  --blue: #084ac6;
+}
+.web article:has(> .wo-coverage) .wo-coverage .heading button:not(.link) {
+  padding-inline: 13px;
+}
+.wo.wo-coverage .wo-split {
+  grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
+}
+.wo.wo-coverage .wo-rings button > div {
+  transform: translateY(-2px);
+  font-size: 14px;
+  color: var(--ink);
+}
+.wo.wo-coverage .wo-rings strong {
+  line-height: 1.27;
+  letter-spacing: -0.35px;
+  transform: translateY(-2px);
+}
+.wo.wo-coverage .wo-rings span {
+  letter-spacing: 0.25px;
+}
+.wo.wo-coverage .wo-rings button:last-child b {
+  color: #0aa497;
+}
+.wo.wo-coverage .wo-rings button:hover strong {
+  color: var(--blue);
+}
+.wo.wo-coverage .wo-split section > .wo-line h3 {
+  letter-spacing: 0.7px;
+}
+.wo.wo-coverage .wo-split .wo-line select {
+  color: #23262f;
+  border-color: #d7dce2;
+  height: 35px;
+}
+.wo.wo-coverage .wo-rank {
+  margin: 20px 0 26px;
+  min-height: 210px;
+}
+.wo.wo-coverage .wo-rank > small {
+  display: block;
+  padding-top: 86px;
+  text-align: center;
+}
+.wo.wo-coverage .wo-rank button {
+  grid-template-columns: minmax(0, 21.35%) minmax(0, 1fr) 30px;
+  text-align: left;
+  gap: 10px;
+}
+.wo.wo-coverage .wo-rank b {
+  font-size: 15px;
+  padding-right: 0;
+}
+.wo.wo-coverage .wo-rank button[aria-pressed='true'] {
+  background: #edf4ff;
+  color: #104ac4;
+}
+.wo.wo-coverage .wo-rank.by-percent button {
+  grid-template-columns: minmax(0, 22%) minmax(0, 1fr) 56px;
+}
+.wo.wo-coverage .wo-rank button > span {
+  max-width: 123px;
+}
+.wo.wo-coverage .wo-gap .link {
+  gap: 3px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.wo.wo-coverage .wo-records header,
+.wo.wo-coverage .wo-tabs button:not(.link) {
+  min-height: 52px;
+}
+.wo.wo-coverage .wo-tabs button:not(.link) {
+  padding-inline: 0;
+}
+.wo.wo-coverage .wo-tabs button:not([aria-selected='true']) {
+  font-weight: 400;
+}
+.wo.wo-coverage .wo-records .wo-tabs {
+  gap: 26px;
+}
+.wo.wo-coverage .wo-tools {
+  margin: 14px 0;
+}
+.wo.wo-coverage .wo-tools .query {
+  width: 28.1%;
+}
+.wo.wo-coverage .wo-tools :is(select, input) {
+  height: 35px;
+  min-height: 35px;
+}
+.wo.wo-coverage .wo-tools input,
+.wo.wo-coverage .wo-tools select:not([aria-label='全部状态']) {
+  border-color: #d9dde3;
+}
+.wo.wo-coverage .wo-tools button.link {
+  font-size: 13px;
+  font-weight: 500;
+}
+.wo.wo-coverage .wo-records th {
+  height: 36px;
+  background: #f5f7fa;
+}
+.wo.wo-coverage .wo-records td {
+  height: 45.9px;
+  color: var(--ink);
+}
+.wo.wo-coverage .wo-records td:first-child {
+  width: 35.5%;
+}
+.wo.wo-coverage .wo-records :is(td, th):nth-child(3) {
+  width: 14.4%;
+}
+.wo.wo-coverage .wo-records td .link {
+  font-size: 13px;
+}
+.wo.wo-coverage .wo-records td:last-child button + button {
+  margin-left: 13px;
+}
+.wo.wo-coverage .wo-records .p4-name {
+  border: none;
+  padding: 0;
+  color: var(--ink);
+  -webkit-text-stroke: 0.15px;
+  background: none;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  display: block;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-height: 0;
+  line-height: 1.5;
+}
+.wo.wo-coverage .wo-records .p4-name:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+.wo.wo-coverage .wo-records footer {
+  padding-inline: 18px;
+  gap: 8px;
+}
+.wo.wo-coverage .wo-records footer form {
+  display: flex;
+  gap: 8px;
+}
+.wo.wo-coverage .wo-records footer :is(button, input, select) {
+  height: 34px;
+  min-width: 31px;
+  font-size: 13px;
+}
+.wo.wo-coverage .wo-records footer :is(input, select) {
+  width: 64px;
+}
+.wo.wo-coverage .wo-records .p4-sep {
+  display: inline-block;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: middle;
+}
+.wo.wo-coverage .wo-records[data-mode='modules'] :is(td, th):not(:first-child) {
+  width: auto;
+}
+.wo.wo-coverage .wo-records[data-mode='modules'] td:first-child {
+  width: 26%;
+}
+.p4-explain > .link:last-child {
+  margin-top: 12px;
+}
+.p4-explain h3 {
+  margin: 21px 0 8px;
+}
+.p4-explain td:last-child {
+  white-space: nowrap;
+}
+.p4-explain .link {
+  text-align: left;
+  white-space: normal;
+}
+.p4-explain td:last-child .link + .link {
+  margin-left: 12px;
+}
+@container (max-width:940px) {
+  .wo.wo-coverage .wo-records[data-mode='points'] :is(th, td) {
+    padding-inline: 6px;
+  }
+  .wo.wo-coverage .wo-records[data-mode='points'] td:first-child {
+    width: 32%;
+  }
+  .wo.wo-coverage .wo-records td:last-child button + button {
+    margin-left: 8px;
+  }
+  .wo.wo-coverage .wo-split section {
+    padding: 14px;
+  }
+  .wo.wo-coverage .wo-split h3 {
+    font-size: 14px;
+  }
+}
+@container (max-width:780px) {
+  .wo.wo-coverage .wo-split {
+    grid-template-columns: 1fr;
+  }
+  .wo.wo-coverage .wo-split .wo-rings button > div {
+    width: min(30cqw, 160px);
+  }
+  .wo.wo-coverage .wo-rings strong {
+    font-size: clamp(21px, 5cqw, 32px);
+  }
+  .wo.wo-coverage .wo-tools select {
+    max-width: unset;
+  }
+  .wo.wo-coverage .wo-records table {
+    min-width: 685px;
+  }
+}
+.wo.wo-coverage .wo-records .p4-covered {
+  display: inline;
+  font-size: 11px;
+  color: #667185;
+  margin-left: 6px;
+}
+@container (max-width:890px) {
+  .wo.wo-coverage .wo-records .p4-covered {
+    display: none;
+  }
+}

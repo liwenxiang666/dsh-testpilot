@@ -1,0 +1,318 @@
+.p1-code .lit,
+.preview pre .lit {
+  background: #fff2bf;
+  color: #293b61;
+  display: block;
+}
+.p1-code {
+  font: 13px/1.8 monospace;
+  overflow: auto;
+  max-height: 62vh;
+}
+.an-source label {
+  display: grid;
+  gap: 8px;
+  padding: 16px 0;
+}
+.p0 .analysis-task .at-context {
+  flex-wrap: wrap;
+  height: auto;
+  min-height: 58px;
+}
+.at-context strong {
+  max-width: min(24vw, 350px);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.an-source .line {
+  padding-top: 12px;
+}
+.at-split > div:first-child {
+  min-width: 0;
+}
+.at-split .at-detail {
+  max-height: 560px;
+  overflow: auto;
+}
+.at-split .at-detail > progress {
+  width: 100%;
+  max-width: none;
+  accent-color: #21af93;
+}
+.at-split .at-detail .line > .link {
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.p0 .an-overview {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.14fr;
+  border-bottom: 1px solid #e3e9f2;
+  padding: 18px 0;
+}
+.an-overview > div {
+  padding: 4px 18px 0;
+  font-size: 14px;
+}
+.an-overview > div + div {
+  border-left: 1px solid #eef0f7;
+}
+.an-graphic {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 16px;
+  align-items: center;
+  margin-top: 12px;
+}
+.an-graphic .line {
+  font-size: 13px;
+  padding: 5px 0;
+  gap: 8px;
+}
+.an-graphic em {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.an-donut {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 12%;
+  background: #ecf1fa;
+  max-width: 148px;
+}
+.an-donut > div {
+  border-radius: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  font-weight: 680;
+  font-size: clamp(16px, 1.8vw, 28px);
+}
+.an-donut small {
+  font-size: 12px;
+  font-weight: 400;
+}
+.an-bars > div {
+  display: grid;
+  grid-template-columns: 22% 1fr 36px;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  font-size: 13px;
+}
+.an-bars progress,
+.an-modules progress {
+  width: 100%;
+  height: 15px;
+  accent-color: #396fe0;
+}
+.an-bars b {
+  text-align: right;
+}
+.an-modules progress {
+  width: 60%;
+}
+.an-entries > .line,
+.an-modules > .line {
+  padding: 12px 16px;
+  background: #fafbfd;
+  flex-wrap: wrap;
+}
+.p0 .an-entries select {
+  max-width: 164px;
+}
+.p0 .an-entries :is(th, td),
+.p0 .an-modules :is(th, td) {
+  font-size: 13px;
+  padding: 10px 16px;
+  vertical-align: middle;
+}
+.p0 .an-entries td .link,
+.p0 .an-modules td:nth-child(4) {
+  display: inline-block;
+  max-width: 22vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: middle;
+  color: #35435f;
+  font-weight: 500;
+}
+.p0 .an-entries td:first-child .link {
+  font-family: monospace;
+  font-weight: 600;
+}
+.p0 .an-entries td .link:hover {
+  color: #2342d6;
+  text-decoration: underline;
+}
+.an-export {
+  padding: 10px 0;
+}
+.analysis-task .an-card,
+.analysis-task .an-checks > section {
+  margin: 14px 0 0;
+  padding: 18px 22px;
+  line-height: 1.75;
+  font-size: 14px;
+}
+.analysis-task .an-card p,
+.an-checks p {
+  color: #47556b;
+  overflow-wrap: anywhere;
+}
+.p0 .analysis-task .an-modules {
+  margin-top: 14px;
+  padding: 0;
+}
+.an-metrics,
+.an-metrics > div {
+  display: flex;
+  align-items: center;
+}
+.an-metrics {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  margin-top: 12px;
+}
+.an-metrics > div {
+  gap: 12px;
+  border-right: 1px solid #edf0f6;
+}
+.an-metrics > div + div {
+  padding-left: 16px;
+}
+.an-metrics svg {
+  border-radius: 8px;
+  background: #f1f5fd;
+  width: 42px;
+  height: 42px;
+  padding: 11px;
+  color: #315eaa;
+}
+.an-metrics b {
+  display: block;
+  line-height: 1.25;
+  font-size: 23px;
+  color: #10182a;
+}
+.an-checks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.an-checks svg {
+  color: #207058;
+}
+.an-card summary {
+  cursor: pointer;
+  color: #28559c;
+}
+.analysis-task
+  .tag:is([data-x='已分析'], [data-x='已复核'], [data-x='已完成']) {
+  color: #128461;
+  background: #ecfaf4;
+}
+@media (max-width: 1080px) {
+  .p0 .an-overview,
+  .an-checks {
+    grid-template-columns: 1fr;
+  }
+  .an-metrics {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 10px;
+  }
+}
+.p0 .analysis-task .an-bars progress {
+  max-width: none;
+  width: 100%;
+  height: 10px;
+  appearance: none;
+  border: 0;
+  background: #edf0f4;
+}
+.an-bars progress::-webkit-progress-bar {
+  background: #edf0f4;
+}
+.an-bars progress::-webkit-progress-value {
+  background: #3363d8;
+}
+.an-bars > div + div progress::-webkit-progress-value {
+  background: #6595e6;
+}
+.p0 .an-bars > div {
+  grid-template-columns: 25% minmax(0, 1fr) 30px;
+}
+.analysis-task .at-loghead .an-foot {
+  padding-top: 14px;
+  border-top: var(--line);
+  margin-top: 14px;
+  font-size: 13px;
+  color: #61728c;
+}
+.at-loghead h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.at-loghead h3 small {
+  font-weight: 400;
+}
+.at-chart div em {
+  display: block;
+  background: #25b292;
+}
+.at-columns small span {
+  color: #138366;
+}
+.at-columns > .line span,
+.at-columns section > .line span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.at-columns > section {
+  min-width: 0;
+}
+.at-columns .an-event {
+  display: block;
+  background: #4780c8;
+  border-radius: 50%;
+  width: 6px;
+  height: 6px;
+  flex: none;
+}
+.at-columns .an-event.finished {
+  background: #15a981;
+}
+.at-columns .line b,
+.at-columns .line small {
+  flex: none;
+}
+.at-work .at-split td .link {
+  color: #1e2e45;
+}
+.p0 .at-context button:not(.link) {
+  color: #355a91;
+  border-color: #d4deed;
+  background: #fbfcff;
+}
+.p0 .at-context button:not(.link):last-child {
+  background: #edf5ff;
+  color: #174999;
+}
+.at-work .at-split td .link:hover {
+  color: #174999;
+}
+.an-scope {
+  max-width: 13vw;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}

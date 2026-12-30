@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>云朵商城 · TestPilot 本地演示</title>
+<style>
+  :root { font: 16px/1.6 system-ui, sans-serif; color: #19233e; background: #f4f6fb; }
+  body { margin: 0 auto; max-width: 1020px; padding: 46px 28px; }
+  * { box-sizing: border-box; }
+  h1, h2, p { margin: 0; }
+  h1 { font-size: 32px; letter-spacing: 1px; }
+  h2 { font-size: 19px; }
+  small, p { color: #526480; }
+  header, form, .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  header, .row { justify-content: space-between; }
+  form { margin: 25px 0; }
+  button, input { font: inherit; border: 1px solid #ccd4e6; border-radius: 7px; padding: 9px 18px; background: white; color: inherit; }
+  input[type=search] { flex: 1; min-width: 120px; }
+  button { cursor: pointer; }
+  button:hover { border-color: #214cdb; }
+  [type=submit], #add { background: #214cdb; color: white; border-color: #214cdb; }
+  button:disabled { cursor: default; opacity: .46; }
+  main { display: grid; gap: 22px; grid-template-columns: 1.7fr 1fr; }
+  section { padding: 24px; border-radius: 12px; border: 1px solid #e0e6f3; background: white; }
+  .product { display: grid; gap: 6px; grid-template-columns: 1fr auto; align-items: center; margin-top: 24px; border-top: 1px solid #e0e6f3; padding-top: 18px; }
+  .product p { grid-column: 1; }
+  .product:last-child { padding-bottom: 10px; }
+  .product[hidden], [hidden] { display: none; }
+  .counter { display: flex; gap: 18px; align-items: center; padding: 18px 0; }
+  .counter button { font-size: 19px; padding: 3px 14px; }
+  #total { font-size: 24px; color: #214cdb; }
+  #empty, #cart { padding-top: 24px; }
+  footer { margin-top: 22px; color: #526480; }
+  footer label { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  @media(max-width: 700px) { main { grid-template-columns: 1fr; } }
+</style>
+<header><h1>云朵商城</h1><small>TestPilot 本地演示 · 商品与价格均为虚构</small></header>
+<form id="search">
+  <input type="search" id="query" placeholder="输入商品名称" aria-label="商品名称">
+  <button type="submit">搜索</button><button type="reset" id="reset">重置</button>
+</form>
+<main>
+  <section>
+    <div class="row"><h2>全部商品</h2><small id="matches" role="status"></small></div>
+    <div class="product">
+      <b>云朵蓝牙耳机</b><strong>¥129.00</strong><p>雾白 · 限购 2 件</p>
+      <button id="add">加入购物车</button>
+    </div>
+    <div class="product"><b>云朵阅读灯</b><strong>¥89.00</strong><p>暖光</p><small>暂时无货</small></div>
+    <p id="empty" hidden>没有匹配的商品</p>
+  </section>
+  <section>
+    <div class="row"><h2>购物车</h2><small id="count"></small></div>
+    <p id="cartEmpty">购物车是空的</p>
+    <div id="cart" hidden>
+      <b>云朵蓝牙耳机</b>
+      <div class="counter">
+        <button aria-label="减少数量" id="minus">−</button><output id="quantity"></output>
+        <button aria-label="增加数量" id="plus">+</button>
+      </div>
+      <div class="row">合计 <strong id="total"></strong></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <label><input type="checkbox" id="simulate">故障演练 · 模拟多件商品只计算一件的金额</label>
+  <p>只在本页模拟，刷新即恢复。不会提交订单。</p>
+</footer>
+<script>
+  const el = (id) => document.getElementById(id);
+  const products = Array.from(document.querySelectorAll('.product'));
+  function search(query) {
+    let count = 0;
+    products.forEach((product) => {
+      product.hidden = !product.querySelector('b').textContent.includes(query.trim());
+      if (!product.hidden) count++;
+    });
+    el('matches').textContent = '共 ' + count + ' 件商品';
+    el('empty').hidden = count !== 0;
+  }
+  el('search').onsubmit = (e) => { e.preventDefault(); search(el('query').value); };
+  el('search').onreset = () => search('');
+  let qty = 0;
+  function renderCart(delta = 0) {
+    qty = Math.max(0, Math.min(2, qty + delta));
+    el('cartEmpty').hidden = !!qty;
+    el('cart').hidden = !qty;
+    el('add').disabled = el('plus').disabled = qty === 2;
+    el('count').textContent = qty + ' 件';
+    el('quantity').textContent = String(qty);
+    const units = el('simulate').checked ? Math.min(1, qty) : qty;
+    el('total').textContent = '¥' + (129 * units).toFixed(2);
+  }
+  el('add').onclick = el('plus').onclick = () => renderCart(1);
+  el('minus').onclick = () => renderCart(-1);
+  el('simulate').onchange = () => renderCart();
+  search('');
+  renderCart();
+</script>
+</html>

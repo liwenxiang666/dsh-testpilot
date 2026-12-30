@@ -1,0 +1,55 @@
+.tp-start {
+  max-width: 760px;
+  margin: clamp(24px, 9vh, 110px) auto;
+  padding: 0 18px;
+}
+.tp-heading > span, .tp-setting h4, .tp-setting span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tp-heading > span {
+  color: var(--blue);
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+.tp-heading h1 { margin: 12px 0; }
+.tp-heading p { font-size: 15px; }
+.tp-launch, .tp-guide, .tp-setting {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.tp-launch {
+  flex-wrap: wrap;
+  margin: 28px 0 10px;
+}
+.tp-start .tp-runtime {
+  margin-top: 38px;
+  padding: 0 22px;
+  border: var(--line);
+  border-radius: 9px;
+  background: white;
+}
+.tp-setting {
+  padding: 20px 0;
+  flex-wrap: wrap;
+}
+.tp-setting + .tp-setting { border-top: var(--line); }
+.tp-setting > div, .tp-guide > div { flex: 1 1 195px; }
+.tp-setting > svg { align-self: flex-start; color: var(--blue); margin: 2px 4px 0 0; }
+.tp-setting h4 { margin: 0 0 5px; font-size: 14px; }
+.tp-setting p { font-size: 13px; overflow-wrap: anywhere; }
+.tp-setting span { color: #187447; font-size: 12px; font-weight: 500; gap: 3px; }
+.tp-setting span > svg { width: 13px; }
+.tp-setting select { width: auto; max-width: 100%; }
+.tp-guide {
+  border: 1px solid #d4dbff;
+  background: #f4f6ff;
+  border-radius: 7px;
+  padding: 14px 18px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.tp-guide b { font-size: 15px; }
+.tp-guide p { margin: 4px 0 0; }

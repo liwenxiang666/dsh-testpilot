@@ -1,0 +1,240 @@
+dialog.wide:has(.p4i) {
+  width: min(1080px, 94vw);
+  max-width: 94vw;
+}
+dialog:has(.p4i) .inside {
+  padding: 19px 22px;
+  overflow: auto;
+}
+dialog:has(.p4i) header h2 {
+  font-weight: 650;
+  font-size: 20px;
+  letter-spacing: 0;
+}
+dialog:has(.p4i) header > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+dialog:has(.p4i) footer {
+  flex-wrap: wrap;
+}
+.p4i {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #242d40;
+  min-width: 0;
+  --ink: #174acc;
+  --stroke: #dce2ee;
+}
+.p4i .field {
+  display: grid;
+  gap: 7px;
+  margin: 0 0 14px;
+}
+.p4i :is(select, input:not([type='checkbox']), textarea) {
+  border: 1px solid var(--stroke);
+  border-radius: 5px;
+  max-width: 100%;
+  font: inherit;
+  color: #293858;
+  background-color: #fff;
+  padding: 6px 9px;
+  min-width: 0;
+}
+.p4i input[type='checkbox'] {
+  vertical-align: middle;
+  accent-color: var(--ink);
+}
+.p4i .field :is(input, select, textarea),
+.p4i .i-column select {
+  width: 100%;
+}
+.p4i .query input:not([type='checkbox']) {
+  padding-left: 33px;
+}
+.p4i .i-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 0 0 12px;
+  flex-wrap: wrap;
+}
+.p4i .i-row > i {
+  flex: 1;
+}
+.p4i .i-row select {
+  max-width: min(100%, 325px);
+}
+.p4i .query {
+  width: 300px;
+  max-width: 100%;
+}
+.p4i .i-tabs {
+  display: flex;
+  gap: 18px;
+  margin: 10px 0 16px;
+  border-bottom: 1px solid var(--stroke);
+  flex-wrap: wrap;
+}
+.p4i .i-row .i-tabs {
+  margin: 0;
+}
+.p4i .i-tabs button {
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 9px 3px;
+  color: #536076;
+  font-size: 14px;
+}
+.p4i .i-tabs [aria-pressed='true'] {
+  border-color: var(--ink);
+  color: var(--ink);
+  font-weight: 600;
+}
+.p4i .i-tabs span {
+  font-size: 12px;
+  display: inline-block;
+  min-width: 22px;
+  padding: 0 4px;
+  background: #f1f4fa;
+  border-radius: 4px;
+}
+.p4i .i-list {
+  overflow: auto;
+  max-height: 45vh;
+  border: 1px solid #e1e6ef;
+  border-radius: 6px;
+}
+.p4i .i-list table {
+  width: 100%;
+  min-width: 635px;
+  border-collapse: collapse;
+}
+.p4i .i-list :is(td, th) {
+  padding: 10px;
+  background: white;
+  vertical-align: middle;
+  text-align: left;
+  font-size: 13px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e7eaf1;
+}
+.p4i .i-list th {
+  background: #f4f6fa;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  font-size: 12px;
+}
+.p4i .i-list td:first-child,
+.p4i .i-list td:nth-child(2) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.p4i .i-list small,
+.p4i .i-column small {
+  display: block;
+  color: #69748a;
+  margin-top: 3px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.p4i .i-sublist .i-row {
+  background: #f7f9fd;
+  padding: 7px 10px;
+  margin: 2px 0;
+}
+.p4i .i-sublist .i-row span {
+  max-width: 42ch;
+  overflow-wrap: anywhere;
+}
+.p4i .i-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 12px 0;
+}
+.p4i .i-column,
+.p4i figure {
+  border: 1px solid var(--stroke);
+  border-radius: 7px;
+  background: #fff;
+  overflow: hidden;
+  min-width: 0;
+  margin: 0;
+}
+.p4i .i-column {
+  padding: 14px;
+  margin: 6px 0;
+}
+.p4i .i-column select {
+  display: block;
+  margin: 10px 0 6px;
+}
+.p4i figure figcaption {
+  padding: 7px 12px;
+  background: #f7f9fc;
+  color: #435370;
+  font-weight: 600;
+}
+.p4i figure p {
+  text-align: center;
+  padding: 40px 0;
+}
+.p4i figure img,
+.p4i .i-diff canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.p4i figure img {
+  cursor: zoom-in;
+}
+.p4i .i-diff canvas[hidden] {
+  display: none;
+}
+.p4i p {
+  color: #485570;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  margin: 8px 0;
+}
+.p4i .i-empty {
+  text-align: center;
+  padding: 22px;
+}
+.p4i .i-notice {
+  padding: 10px 14px;
+  background: #f1f5ff;
+  color: #264b9a;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+.p4i .i-hint {
+  color: #647187;
+  font-size: 12px;
+  margin-top: 12px;
+}
+.p4i .i-failed,
+.p4i .i-list .i-failed {
+  color: #b23925;
+}
+.p4i pre {
+  font: 13px/1.5 monospace;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  background: #f5f7fc;
+  padding: 11px 14px;
+  border-radius: 5px;
+}
+.p3s .p3-options .p3box {
+  min-width: 147px;
+  z-index: 5;
+}
+@media (max-width: 800px) {
+  .p4i .i-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

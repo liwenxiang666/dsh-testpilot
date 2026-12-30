@@ -1,0 +1,32 @@
+name: Verify and package TestPilot
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  linux-x64:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts
+      - run: python -m pip install -r requirements-build.txt
+      - run: node node_modules/playwright-core/cli.js install --with-deps chromium
+      - run: echo "CHROME_PATH=$(node -p 'require("playwright-core").chromium.executablePath()')" >> "$GITHUB_ENV"
+      - run: npm test
+      - run: npm run release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: testpilot-linux-x64
+          path: |
+            release/*.tgz
+            release/*.tgz.sha256

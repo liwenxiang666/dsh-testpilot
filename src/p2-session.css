@@ -1,0 +1,240 @@
+/* Web 测试准备。保持公共流程库与测试概览相同的标题和分页尺度。 */
+.web
+  article:has(> .wo)
+  :is(.wo.flow-library, .wo.p2-sessions, .wo.p2-environments)
+  .heading {
+  margin-bottom: 20px;
+}
+.web .flow-library .heading h1 { position:relative; bottom:1px; }
+.web .flow-library .heading h1,
+.web .p2-environments .heading h1,
+.web .p2-sessions .heading h1 {
+  font-weight: 650;
+}
+.web .flow-library :is(th, td, button.link),
+.web .p2-sessions .assetActions button.link {
+  font-weight: 500;
+}
+.web .flow-library .heading button,
+.web .flow-library .flow-maintain button {
+  color: var(--blue);
+  font-weight: 600;
+  padding-inline: 12px;
+}
+.web .flow-library tr > :nth-child(2) {
+  width: 172px;
+  padding-right: 6px;
+}
+.web .flow-library tr > :last-child {
+  width: 147px;
+}
+.web .flow-library td:nth-child(5) {
+  padding-left: 21px;
+}
+.web .flow-library td:nth-child(5):has([data-state]) {
+  padding-left: 12px;
+}
+.web .flow-library footer button {
+  padding-inline: 11px;
+  font-weight: 500;
+}
+.web .flow-library footer button:disabled {
+  color: #536794;
+  opacity: 1;
+}
+.web .flow-library section.flow-maintain {
+  padding-block: 16px;
+}
+.web .flow-library .flow-maintain button {
+  font-size: 14px;
+  min-width: 152px;
+}
+.web .flow-library td.blank {
+  text-align: center;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel {
+  margin: 0 0 18px;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel .bar {
+  background: white;
+  padding: 15px 16px;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.web
+  :is(.p2-environments, .p2-sessions)
+  .casepanel
+  .bar
+  :is(select, button, input) {
+  font-size: 13px;
+  min-height: 36px;
+  max-width: 100%;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel .bar select {
+  width: 148px;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel .bar .query {
+  min-width: 180px;
+  width: 340px;
+  max-width: 100%;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel .bar .query input {
+  width: 100%;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel th {
+  height: 37px;
+  font-size: 12px;
+  font-weight: 500;
+  background: #f5f7fb;
+  color: #576278;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel tr > :first-child {
+  padding-left: 18px;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel tr > td:last-child {
+  border-left: 0;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel footer {
+  min-height: 54px;
+  padding: 10px 18px;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel footer :is(select, button) {
+  min-height: 34px;
+}
+.web :is(.p2-environments, .p2-sessions) .casepanel footer button:disabled {
+  color: #6377a4;
+  background: #edf2ff;
+  opacity: 1;
+}
+.web
+  :is(.p2-environments, .p2-sessions)
+  section:not(.casepanel)
+  button:not(.link) {
+  font-size: 13px;
+  color: var(--blue);
+  border-color: #c1cee4;
+}
+.web .p2-environments section:not(.casepanel) p {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.web .p2-sessions .tabs {
+  display: flex;
+  align-items: stretch;
+  margin: 0;
+  height: 46px;
+  padding-inline: 16px;
+  gap: 22px;
+}
+.web .p2-sessions .tabs button {
+  padding: 0 2px;
+  font-weight: 500;
+  font-size: 14px;
+  height: 45px;
+}
+.web .p2-sessions .tabs button[aria-selected='true'] {
+  font-weight: 650;
+}
+.p2-sessions .tabQty {
+  font-size: 12px;
+  border-radius: 3px;
+  padding: 2px 6px;
+  margin-left: 2px;
+  background: #f3f5f8;
+}
+.p2-sessions [aria-selected='true'] .tabQty {
+  background: #eef3ff;
+}
+.web .p2-sessions .assetTable tr > td:first-child button.link {
+  font-size: 13px;
+  font-weight: 600;
+}
+.web .p2-sessions .assetTable tr > td .tag {
+  padding: 3px 7px;
+  font-size: 12px;
+}
+.web .p2-sessions .assetTable tr > td .assetActions {
+  row-gap: 3px;
+}
+.web .p2-sessions .accountMaintain h3 {
+  margin: 0 0 10px;
+}
+.web .p2-sessions .assetTable + h3 {
+  font-size: 16px;
+  margin: 20px 0 12px;
+}
+.p2-catalog .pair > label {
+  display: grid;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+.p2-catalog .pair > label select {
+  width: 100%;
+}
+.p2-catalog .vars {
+  padding: 12px 0;
+  border-top: var(--line);
+}
+.p2-catalog .vars label {
+  min-width: 0;
+  flex: 1;
+  display: grid;
+  gap: 6px;
+}
+.p2-catalog .vars :is(input, select) {
+  min-width: 0;
+  width: 100%;
+}
+.p2-catalog [role='alert'] {
+  color: #ad3030;
+}
+@container (max-width: 980px) {
+  .web .p2-sessions .casepanel .bar .query {
+    width: 240px;
+  }
+  .web .p2-sessions .casepanel .bar select {
+    width: 128px;
+  }
+  .web .p2-sessions .bar > small {
+    display: none;
+  }
+  .web .p2-sessions .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.web .flow-library :is(.bar, footer) select {
+  appearance: none;
+  background: #fff
+    url("data:image/svg+xml,%3Csvg width='11' height='6' viewBox='0 0 11 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m1 1 4.5 4 4.5-4' stroke='%23414b5a' fill='none' stroke-width='1.15'/%3E%3C/svg%3E")
+    right 6px center no-repeat;
+  padding-right: 21px;
+  padding-left: 14px;
+}
+.web .flow-library .heading button:first-child {
+  min-width: 100px;
+}
+.web .flow-library .heading button:last-child {
+  min-width: 89px;
+}
+.web .flow-library .bar {
+  padding-bottom: 14px;
+}
+.web .flow-library section:first-of-type {
+  margin-bottom: 19px;
+}
+.web .flow-library tr > td:nth-child(4) {
+  padding-left: 16px;
+}
+.web .flow-library footer {
+  gap: 6px;
+}
+.web .flow-library footer select {
+  padding-left: 11px;
+  color: #687182;
+}
+.web .flow-library .flow-maintain h3 {
+  margin-bottom: 11px;
+}

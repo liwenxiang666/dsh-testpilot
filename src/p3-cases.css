@@ -1,0 +1,500 @@
+/* Web case library. The host supplies the navigation and breadcrumb. */
+.p0.web .p3-cases {
+  --blue: #0a44c3;
+  --rule: #dadde3;
+  color: #16191f;
+  font-size: 13px;
+}
+.p0.web .p3-cases > .heading {
+  height: auto;
+  min-height: 36px;
+  margin: 0 0 20px;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.p0.web .p3-cases > .heading h1 {
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+.p0.web .p3-cases > .heading .line {
+  gap: 8px;
+}
+.p0.web .p3-cases > .heading button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #c2d0e8;
+  color: var(--blue);
+  background: white;
+  border-radius: 4px;
+  height: 35px;
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.p0.web .p3-cases em {
+  font-style: normal;
+  line-height: 20px;
+  min-width: 22px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  background: #eef0f4;
+  color: #606c7f;
+  border-radius: 4px;
+  padding: 0 6px;
+}
+.p0.web .p3-cases button svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 1.7;
+  flex: none;
+}
+.p0.web .p3-switch {
+  border-bottom: 1px solid #dde0e5;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 22px;
+  height: 46px;
+}
+.p0.web .p3-switch button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: #596373;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  font-size: 14px;
+  height: 100%;
+  padding: 0 4px 3px;
+}
+.p0.web .p3-switch button[aria-selected='true'] {
+  font-weight: 600;
+  color: var(--blue);
+  border-color: #5375ba;
+}
+.p0.web .p3-switch button[aria-selected='true'] em {
+  background: #e6edff;
+  color: var(--blue);
+}
+.p0.web .p3-library,
+.p0.web .p3-records {
+  border: 1px solid var(--rule);
+  border-radius: 7px;
+  overflow: hidden;
+  background: white;
+}
+.p0.web .p3-library {
+  display: grid;
+  grid-template-columns: clamp(175px, 20%, 242px) minmax(0, 1fr);
+  min-height: clamp(410px, calc(100vh - 255px), 810px);
+}
+.p0.web .p3-library.mini {
+  grid-template-columns: 40px minmax(0, 1fr);
+}
+.p0.web .p3-branch {
+  position: relative;
+  border-right: 1px solid #d6d9df;
+}
+.p0.web .p3-branch > header {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding: 3px 10px 0 15px;
+  font-size: 14px;
+}
+.p0.web .mini .p3-branch > header {
+  padding: 4px;
+}
+.p0.web .p3-branch > header button {
+  padding: 4px;
+  color: #575e66;
+  width: 29px;
+}
+.p0.web .p3-library i {
+  flex: 1;
+}
+.p0.web .p3-library input:not([type='checkbox']),
+.p0.web .p3-library select {
+  background-color: white;
+  font-size: 13px;
+  color: #171b25;
+  height: 35px;
+  border: 1px solid #d8dbe1;
+  border-radius: 5px;
+  min-width: 0;
+}
+.p0.web .p3-branch > input {
+  width: calc(100% - 24px);
+  margin: 0 12px;
+}
+.p0.web .p3-nodes {
+  position: absolute;
+  inset: 94px 0 0;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.p0.web .p3-nodes button {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  height: 38px;
+  padding: 0 14px 0 11px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 8px;
+  font-size: 13px;
+  color: #15181e;
+  text-align: left;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.p0.web .p3-nodes button span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.p0.web .p3-nodes button.p3-leaf {
+  padding-left: 48px;
+}
+.p0.web .p3-sub {
+  position: relative;
+}
+.p0.web .p3-sub button:last-child {
+  padding-left: 29px;
+}
+.p0.web .p3-sub button:not(:last-child) {
+  position: absolute;
+  z-index: 1;
+  left: 4px;
+  width: 28px;
+  padding: 3px;
+  color: #606876;
+}
+.p0.web .p3-sub button:not(:last-child) svg {
+  width: 13px;
+}
+.p0.web .p3-nodes button[aria-current='true'] {
+  background: #eef3ff;
+  color: var(--blue);
+  border-color: var(--blue);
+  font-weight: 600;
+}
+.p0.web .p3-cases button:hover:not(:disabled):not(.primary) {
+  background-color: #eff4ff;
+  color: #073fa7;
+}
+.p0.web .p3-grid {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.p0.web .p3-criteria {
+  display: grid;
+  grid-template-columns: 1fr 16.6% 16.6%;
+  gap: 8px;
+  padding: 13px 15px 0;
+}
+.p0.web .p3-criteria .query {
+  width: 100%;
+  max-width: none;
+  display: flex;
+  position: relative;
+  align-items: center;
+  height: 35px;
+}
+.p0.web .p3-criteria .query input {
+  padding-left: 32px;
+  width: 100%;
+}
+.p0.web .p3-criteria .query svg {
+  position: absolute;
+  left: 9px;
+  width: 16px;
+  color: #69717f;
+}
+.p0.web .p3-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px 12px;
+}
+.p0.web .p3-pills button {
+  height: 32px;
+  gap: 7px;
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  padding: 0 9px;
+}
+.p0.web .p3-pills button[aria-pressed] {
+  background: white;
+  border: 1px solid transparent;
+  color: #354254;
+  font-weight: 500;
+  border-radius: 4px;
+}
+.p0.web .p3-pills button[aria-pressed='true'] {
+  background: #edf3ff;
+  border-color: #c2d4f8;
+  color: var(--blue);
+  font-weight: 600;
+}
+.p0.web .p3-pills u {
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+  background: #939cab;
+}
+.p0.web .p3-pills u[data-state='通过'] {
+  background: #169264;
+}
+.p0.web .p3-pills u[data-state='失败'] {
+  background: #d94348;
+}
+.p0.web .p3-pills u[data-state='受阻'] {
+  background: #c89136;
+}
+.p0.web .p3-lines {
+  flex: 1;
+  overflow: auto;
+}
+.p0.web .p3-lines table {
+  width: 100%;
+  min-width: 710px;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+.p0.web .p3-lines :is(td, th) {
+  border: 0;
+  border-bottom: 1px solid #e9eaee;
+  padding: 0 12px;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: middle;
+  height: 48.4px;
+  font-size: 13px;
+  color: #222a39;
+  font-weight: 400;
+}
+.p0.web .p3-lines th {
+  height: 46px;
+  color: #566074;
+  font-size: 12px;
+  font-weight: 600;
+  background: #f5f7fa;
+}
+.p0.web .p3-lines :is(td, th):first-child {
+  text-align: right;
+  padding: 0 9px 0 2px;
+}
+.p0.web .p3-lines :is(td, th):last-child {
+  text-align: right;
+  padding: 0 17px 0 0;
+}
+.p0.web .p3-lines td:last-child button + button {
+  margin-left: 13px;
+}
+.p0.web .p3-lines .link {
+  font-size: 13px;
+  padding: 0;
+  color: var(--blue);
+  font-weight: 600;
+}
+.p0.web .p3-lines :is(.p3-text, .p3-text:hover) {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-start;
+  border: none;
+  padding: 0;
+  background: transparent;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 13px;
+  color: #11161d;
+  height: 36px;
+}
+.p0.web .p3-lines strong {
+  font-weight: 500;
+  flex-shrink: 0;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.p0.web .p3-lines small {
+  display: inline;
+  color: #687281;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 400;
+}
+.p0.web .p3-lines .tag {
+  flex: none;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border: 0;
+  border-radius: 4px;
+}
+.p0.web .p3-lines tr:is(:hover, [data-selected='true']) {
+  background: #f5f8ff;
+}
+.p0.web .p3-lines input {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  accent-color: var(--blue);
+  margin: 0;
+}
+.p0.web .p3-grid > .p3-pages {
+  margin: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-top: 1px solid #e3e6eb;
+  font-size: 12px;
+  color: #636c7b;
+  flex-wrap: wrap;
+  min-height: 50px;
+}
+.p0.web .p3-pages label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.p0.web .p3-grid .p3-pages :is(input:not([type='checkbox']), select) {
+  width: 64px;
+  height: 34px;
+}
+.p0.web .p3-pages button {
+  padding: 0 9px;
+  height: 34px;
+  min-width: 32px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+.p0.web .p3-pages button.primary {
+  background: var(--blue);
+  color: white;
+}
+.p0.web .p3-pages button:disabled {
+  background: #edf2fc;
+  opacity: 1;
+  color: #97a7cb;
+}
+.p3-records,
+.p3-shelf {
+  padding: 15px;
+}
+:is(.p3-records, .p3-shelf) td small {
+  display: block;
+}
+:is(.p3-records, .p3-shelf) .line {
+  margin-bottom: 12px;
+}
+:is(.p3-records, .p3-shelf) td:last-child {
+  white-space: nowrap;
+}
+:is(.p3-records, .p3-shelf) td:last-child button {
+  margin-left: 8px;
+}
+@media (max-width: 1340px) {
+  .p0.web .p3-lines :is(td, th) {
+    padding: 0 5px;
+  }
+  .p0.web .p3-lines :is(td, th):last-child {
+    padding-right: 7px;
+  }
+  .p0.web .p3-lines td:last-child button + button {
+    margin-left: 7px;
+  }
+}
+@media (max-width: 1120px) {
+  .p0.web .p3-library {
+    grid-template-columns: 165px minmax(0, 1fr);
+  }
+  .p0.web .p3-lines table {
+    min-width: 670px;
+  }
+  .p0.web .p3-grid .p3-pages {
+    gap: 4px;
+  }
+  .p0.web .p3-criteria {
+    grid-template-columns: minmax(0, 1fr) 110px 95px;
+  }
+}
+@media (max-width: 860px) {
+  .p0.web .p3-library {
+    display: flex;
+    flex-direction: column;
+  }
+  .p0.web .p3-branch {
+    border-bottom: 1px solid var(--rule);
+    border-right: none;
+  }
+  .p0.web .p3-nodes {
+    position: static;
+    max-height: 160px;
+  }
+  .p0.web .p3-criteria {
+    grid-template-columns: 1fr 1fr;
+  }
+  .p0.web .p3-criteria .query {
+    grid-column: 1/-1;
+  }
+  .p0.web .p3-cases > .heading .line {
+    flex-wrap: wrap;
+  }
+}
+.shell.p0.web main > article[data-page='自动化用例']:has(> .p3-cases) {
+  padding-top: 24px;
+}
+.p0.web .p3-pills button {
+  min-height: 0;
+}
+.p0.web .p3-lines table {
+  margin: 0;
+  display: table;
+}
+.p0.web .p3-switch button:not([aria-selected='true']) {
+  font-weight: 400;
+}
+.p0.web .p3-pages .page-dot {
+  display: inline-block;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  vertical-align: middle;
+  background: currentColor;
+}
+.p0.web .p3-lines td:nth-child(5) small {
+  margin-left: 8px;
+}
+.p0.web .p3-lines td:nth-child(3) small {
+  margin-left: 4px;
+}
+.p0.web .p3-nodes button.p3-leaf {
+  padding-left: 42px;
+}
+.p0.web .p3-lines strong {
+  -webkit-text-stroke: 0.14px;
+}
+.p0.web .p3-lines .tag {
+  padding-block: 4px;
+  padding-inline: 10px;
+}

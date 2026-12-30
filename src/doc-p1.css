@@ -1,0 +1,230 @@
+/* Project documents. The quick viewer scrolls paper pages inside the dialog. */
+.p0 .project-library .project-title button:has(svg) {
+  background: #eef3ff;
+  color: #174bbd;
+  border-color: #c6d5ed;
+  font-weight: 600;
+}
+.project-library .doc-library .bar .query input {
+  width: 100%;
+}
+.project-library .doc-library .doc-name button {
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.project-library .doc-library .doc-name > span {
+  flex-shrink: 0;
+}
+.project-library .doc-menu {
+  overflow: auto;
+  max-height: calc(100dvh - 20px);
+}
+dialog.wide:has(.doc-original) {
+  width: 960px;
+  max-height: 85vh;
+  border: 1px solid #d9dde3;
+  border-radius: 8px;
+}
+dialog.wide:has(.doc-original)::backdrop {
+  background: rgb(22 31 48 / 31%);
+  backdrop-filter: none;
+}
+dialog:has(.doc-original) > .dialog {
+  height: calc(85vh - 2px);
+  background: #fafafa;
+  overflow: hidden;
+}
+dialog:has(.doc-original) > .dialog > header {
+  height: 45px;
+  min-height: 45px;
+  padding: 0 12px;
+  background: #fff;
+}
+dialog:has(.doc-original) > .dialog > header > button {
+  color: #1645b7;
+  border: 0;
+  padding: 0;
+  width: 34px;
+}
+dialog:has(.doc-original) > .dialog > header > div,
+dialog:has(.doc-original) > .dialog > footer {
+  display: none;
+}
+dialog.wide:has(.doc-original) > .dialog > .inside {
+  padding: 14px;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+}
+.doc-original .doc-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+.doc-pages > img,
+.doc-page {
+  display: block;
+  background: white;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto 14px;
+  box-shadow: 0 1px 5px #19203216;
+}
+.doc-page {
+  padding: 6% 10%;
+  font-size: 16px;
+  line-height: 1.72;
+  color: #202936;
+  overflow-wrap: anywhere;
+}
+.doc-page h1 {
+  font-size: 26px;
+  margin: 0 0 25px;
+}
+.doc-page h2 {
+  font-size: 19px;
+  color: #205842;
+}
+.doc-page h3 {
+  font-size: 18px;
+}
+.doc-page table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: normal;
+  min-width: 0;
+}
+.doc-page td,
+.doc-page th {
+  white-space: normal;
+  border: 1px solid #d0d9de;
+  font-size: 15px;
+  padding: 10px;
+}
+.doc-page th {
+  background: #e7eff2;
+}
+.doc-page img,
+.doc-light {
+  max-width: 100%;
+  display: block;
+  margin: 10px auto;
+}
+.doc-pages > img {
+  aspect-ratio: auto 1 / 1.414;
+}
+.doc-p1 > .doc-pages {
+  background: #f5f6f8;
+  padding: 16px;
+  max-height: 72vh;
+  overflow: auto;
+}
+.doc-p1 > .doc-page > .prose {
+  padding: 0;
+  border: 0;
+}
+.doc-p1 > img {
+  max-width: 100%;
+}
+.doc-p1 > .doc-source {
+  max-height: 65vh;
+  overflow: auto;
+  padding: 10px 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #fdfdfe;
+  font-size: 14px;
+  line-height: 1.9;
+}
+.doc-source > span {
+  display: flex;
+  padding: 1px 15px 1px 0;
+  min-height: 1.9em;
+}
+.doc-source > span::before {
+  content: attr(data-line);
+  flex: 0 0 54px;
+  text-align: right;
+  color: #77849d;
+  margin-right: 20px;
+  border-right: 1px solid #e4e8f0;
+  padding-right: 13px;
+  user-select: none;
+}
+.doc-source > span[aria-current] {
+  background: #e7efff;
+  box-shadow: inset 3px 0 #1546be;
+  color: #133d91;
+}
+.doc-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+}
+.doc-figures button {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+.doc-figures img {
+  width: 100%;
+  height: 130px;
+  object-fit: contain;
+  background: #f7f8fa;
+}
+.doc-pages > img {
+  max-height: none;
+  height: auto;
+}
+dialog:has(.doc-original) > .dialog > header {
+  justify-content: flex-end;
+  align-items: center;
+}
+.p0 .project-library .project-title {
+  margin-bottom: 23px;
+}
+.p0 .project-library .doc-library .bar {
+  padding-block: 13.5px;
+}
+.p0 .project-library .doc-library .bar button:not(.link) {
+  padding-inline: 17px;
+}
+.p0 .project-library .doc-library .doc-name {
+  align-items: center;
+}
+.p0 .project-library .doc-library td:first-child {
+  width: 5.45%;
+}
+.p0 .project-library .doc-library td:nth-child(2) {
+  width: 31.25%;
+}
+.p0 .project-library .doc-library td:first-child input {
+  margin-left: 4px;
+}
+.p0 .project-library .doc-library footer {
+  padding-block: 13px;
+  color: #222935;
+}
+.p0 .doc-library footer button:disabled {
+  background: #f5f6f8;
+  opacity: 1;
+  color: #838a96;
+  border-color: #dcdee3;
+}
+.p0 .doc-library footer button {
+  padding-inline: 12px;
+  font-weight: 400;
+}
+.p0 .doc-library footer form button {
+  padding-inline: 11px;
+}
+.doc-library .doc-separator {
+  display: inline-block;
+  vertical-align: middle;
+  width: 2px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 50%;
+}

@@ -1,0 +1,397 @@
+/* Module design and branch map share a fixed heading baseline. */
+[data-page='测试点'] .pt-module {
+  padding-right: 5px;
+  color: #242d40;
+}
+.pt-module .pt-back {
+  margin: 4px 0 0 -15px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.pt-module .pt-back button {
+  font-size: 13px;
+  font-weight: 400;
+}
+[data-page='测试点'] .pt-module .heading {
+  margin-top: 30px;
+  margin-bottom: 0;
+}
+.pt-module .heading h1 {
+  font-size: 32px;
+  line-height: 43px;
+  margin: 0;
+  letter-spacing: -0.8px;
+  color: #242d40;
+}
+.pt-module .heading p {
+  font-size: 13px;
+  line-height: 20px;
+  margin: 7px 0 0;
+}
+.pt-module .heading button {
+  font-size: 12px;
+  min-height: 33px;
+  font-weight: 400;
+  color: #39485e;
+  padding: 6px 13px;
+}
+.pt-module .modcode {
+  display: block;
+  font: 12px/16px system-ui;
+  margin-top: 3px;
+}
+[data-page='测试点'] .pt-module .cards {
+  gap: 14px;
+  margin: 16px 0;
+}
+[data-page='测试点'] .pt-module .cards > button {
+  min-height: 98px;
+  padding-bottom: 12px;
+  font-size: 13px;
+  color: #49536b;
+}
+[data-page='测试点'] .pt-module .cards button b {
+  font-size: 33px;
+  line-height: 36px;
+  margin-top: 10px;
+  letter-spacing: 1px;
+  color: #21293e;
+}
+[data-page='测试点'] .pt-module .cards button:first-child b {
+  color: #5058be;
+}
+.pt-module .pointpanel > .bar {
+  min-height: 60px;
+  padding: 11px 16px;
+  gap: 8px;
+}
+.pt-module .pointpanel > .bar .query {
+  width: 195px;
+  max-width: 225px;
+  min-width: 160px;
+}
+.pt-module .pointpanel > .bar select {
+  width: 110px;
+  min-width: 0;
+  padding: 3px 7px;
+  color: #3c495e;
+}
+.pt-module .pointpanel > .bar select:first-of-type {
+  width: 99px;
+}
+.pt-module .segments button {
+  font-weight: 400;
+  min-width: auto;
+  font-size: 13px;
+  color: #3655ad;
+  padding-inline: 10px;
+}
+.pt-module .pointpanel .split,
+.pt-module .pointpanel .split:not(:has(.map)) {
+  grid-template-columns: 182px minmax(0, 1fr);
+}
+.pt-module .tree {
+  background: #fbfcff;
+  padding: 8px 9px;
+}
+.pt-module .tree button {
+  font-size: 12px;
+  font-weight: 400;
+  color: #47536a;
+  min-height: 39px;
+}
+.pt-module .tree button[aria-selected='true'] {
+  font-weight: 600;
+  color: #4255b6;
+}
+.pt-module .quick {
+  height: 50px;
+  padding: 8px 12px;
+  background: #fafbfe;
+  border-bottom: 1px solid #e1e6ef;
+}
+.pt-module .quick label {
+  height: 32px;
+  background: white;
+}
+.pt-module .quick input {
+  height: 30px;
+  min-height: 0;
+  font-size: 12px;
+}
+.pt-module .pointpanel table th {
+  font-size: 12px;
+  height: 32px;
+  color: #465368;
+}
+.pt-module .pointpanel table th:last-child {
+  width: 19.5%;
+}
+.pt-module .pointpanel table td {
+  height: 58px;
+  padding: 5px 10px;
+  font-size: 12px;
+  color: #283043;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+.pt-module .pointpanel table td:first-child .link {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 12px;
+  line-height: 17px;
+  color: #2a354b;
+  text-align: left;
+}
+.pt-module .pointpanel td small {
+  font-size: 10px;
+  margin: 3px 0 0;
+  line-height: 14px;
+}
+.pt-module .pointpanel td:nth-child(2) .link {
+  font-size: 12px;
+  font-weight: 400;
+  color: #4255aa;
+}
+.pt-module .pointpanel .pt-state,
+.pt-module .pointpanel .tag {
+  font-size: 11px;
+  border-radius: 3px;
+  padding: 1px 6px;
+  line-height: 17px;
+  display: block;
+  width: fit-content;
+}
+.pt-state {
+  background: #e7f6ee;
+  color: #1e6850;
+  margin-top: 4px;
+}
+.pt-state[data-level='草稿'] {
+  color: #70531f;
+  background: #fff5e0;
+}
+.pt-state[data-level='退回'] {
+  color: #a92d22;
+  background: #ffedee;
+}
+.pt-module .pointpanel td:last-child {
+  position: relative;
+}
+.pt-module .rowMenu:not([open]) {
+  position: absolute;
+  top: 11px;
+  right: 12px;
+}
+.pt-module .rowMenu summary {
+  font-size: 0;
+}
+.pt-module .rowMenu summary::after {
+  content: '⋯';
+  color: #677795;
+  font: 700 16px/22px system-ui;
+}
+.pt-module .rowMenu[open] summary::after {
+  content: '收起';
+  font-size: 12px;
+}
+.pt-module .map .bar {
+  padding: 10px 12px;
+  min-height: 54px;
+  font-size: 12px;
+  gap: 8px;
+  color: #586477;
+}
+.pt-module .map .bar button,
+.pt-module .map .bar select {
+  font-weight: 400;
+  color: #475367;
+  border-color: #dbe0e9;
+}
+.pt-module .map .bar button {
+  padding: 5px 12px;
+}
+.pt-module .map p {
+  font-size: 12px;
+  color: #586477;
+  line-height: 18px;
+  padding: 7px 12px;
+  margin: 0;
+}
+.pt-module .map .canvas {
+  min-height: 524px;
+  position: relative;
+}
+.pt-module .map.maximum .canvas {
+  min-height: 0;
+}
+.pt-module .pt-night .canvas {
+  background:
+    radial-gradient(#373b4d 0.85px, transparent 0.95px) 0 0/17px 17px,
+    #232737;
+}
+.pt-module .canvas > div > div > svg {
+  width: 1100px;
+}
+.pt-module .canvas .rootnode {
+  width: 260px;
+  height: 60px;
+  line-height: 28px;
+  font-size: 24px;
+  font-weight: 400;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  padding-inline: 12px;
+  border-radius: 19px;
+}
+.pt-module .pt-night .rootnode {
+  border: 2px solid #454c5d;
+  background: #2d3545;
+}
+.pt-module .canvas .node {
+  font-weight: 400;
+}
+.pt-module .pt-night .canvas .node {
+  background: #4c5168;
+  color: white;
+}
+.pt-module .canvas .leaf {
+  font-size: 15px;
+  line-height: 20px;
+  text-align: left;
+  font-weight: 400;
+  padding: 3px 8px;
+}
+.pt-module .pt-night .leaf {
+  color: #d7d9de;
+}
+.pt-module .pt-night .leaf:is(:hover, [aria-pressed='true']) {
+  background: #373d56;
+  color: #fff;
+}
+.pt-module .canvas .leaf small {
+  color: #4b5866;
+  font-size: 11px;
+  padding: 1px 3px;
+  line-height: 17px;
+}
+.pt-module .canvas .leaf small span {
+  background: #e1f4e7;
+  color: #24604c;
+  padding: 1px 4px;
+  margin: 0 5px 0 -3px;
+}
+.pt-module .canvas .rootPlus {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  padding: 5px;
+}
+@media (max-width: 1170px) {
+  .pt-module .pointpanel .split,
+  .pt-module .pointpanel .split:not(:has(.map)) {
+    grid-template-columns: 144px minmax(0, 1fr);
+  }
+  .pt-module .map .bar {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 855px) {
+  .pt-module .pointpanel .split,
+  .pt-module .pointpanel .split:not(:has(.map)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pt-module .tree {
+    display: flex;
+    overflow: auto;
+  }
+  .pt-module .tree button {
+    min-width: 145px;
+  }
+  .pt-module .tree small {
+    display: none;
+  }
+  .pt-module .pt-back {
+    margin-left: 0;
+  }
+}
+[data-page='测试点'] .po {
+  margin-right: 5px;
+}
+[data-page='测试点'] .po .po-ring,
+[data-page='测试点'] .po .po-ring span {
+  border-radius: 39%;
+}
+[data-page='测试点'] .pt-module .cards {
+  margin-top: 18px;
+  margin-bottom: 15px;
+}
+.pt-module .heading button {
+  transform: translateY(9px);
+}
+.pt-module .rowMenu:not([open]) summary {
+  opacity: 0;
+}
+.pt-module tr:hover .rowMenu summary,
+.pt-module .rowMenu summary:focus-visible {
+  opacity: 1;
+}
+@media (hover: none) {
+  .pt-module .rowMenu:not([open]) summary {
+    opacity: 1;
+  }
+}
+
+/* The branch directory scrolls independently of the mind-map viewport. */
+.pt-module .split:has(.map) > .tree {
+  max-height: 610px;
+}
+.pt-module .canvas :is(.rootnode, .node, .leaf) {
+  white-space: normal;
+  word-break: break-all;
+  max-width: none;
+  text-align: center;
+}
+.pt-module .canvas .node {
+  font-size: 16px;
+  line-height: 22px;
+}
+.pt-module .canvas .leaf {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 16px;
+  line-height: 21px;
+  gap: 3px;
+  text-align: left;
+  padding-block: 4px;
+  text-wrap: wrap;
+}
+.pt-module .canvas .pt-twig {
+  position: absolute;
+}
+.pt-module .canvas .pt-add {
+  opacity: 0;
+  pointer-events: none;
+}
+.pt-module .canvas .pt-twig:is(:hover, :focus-within, :has(.leaf[aria-pressed='true'])) .pt-add {
+  opacity: 1;
+  pointer-events: auto;
+}
+.pt-module .canvas .rootPlus svg {
+  height: 16px;
+  width: 16px;
+  stroke: currentColor;
+}
+.pt-module .map .bar button {
+  white-space: nowrap;
+}
+.pt-module .map .bar :is(button:nth-child(3), button:nth-child(4)) {
+  margin-inline-end: 8px;
+}
+.pt-module .map .bar button:nth-child(4) {
+  margin-inline-start: 8px;
+}

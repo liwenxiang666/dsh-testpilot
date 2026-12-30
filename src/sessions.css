@@ -1,0 +1,253 @@
+[data-page='公共流程与状态'] .tabQty {
+  margin-left: 7px;
+  padding: 1px 6px;
+  font-size: 11px;
+  background: #eff2f9;
+  color: #56627c;
+  border-radius: 4px;
+}
+[data-page='公共流程与状态'] [aria-selected='true'] .tabQty {
+  background: #e5ebff;
+  color: #274adb;
+}
+.web .assetTable > .bar {
+  gap: 10px;
+}
+.web .assetTable table {
+  table-layout: fixed;
+  min-width: 804px;
+}
+.web .assetTable tr > * {
+  padding: 12px 8px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  vertical-align: middle;
+}
+.web .assetTable tr > :first-child {
+  width: 20%;
+  padding-left: 14px;
+}
+.web .assetTable tr > :nth-child(2) {
+  width: 13%;
+}
+.web .assetTable tr > :last-child {
+  width: 23%;
+}
+.web .assetTable.asset1 tr > :last-child {
+  width: 29%;
+}
+.web .assetTable tr > td small {
+  display: block;
+  font-size: 11px;
+  line-height: 1.55;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.web .assetTable tr > td:first-child button {
+  white-space: normal;
+  text-align: left;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.assetActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 11px;
+}
+.web .assetActions button.link {
+  margin: 0;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.web .assetTable .tag {
+  padding: 2px 4px;
+  font-size: 11px;
+  white-space: normal;
+}
+.web .accountMaintain {
+  margin: 17px 0;
+  padding: 16px;
+  border: var(--line);
+  background: white;
+  border-radius: 9px;
+}
+.web .accountMaintain h3 {
+  margin-top: 0;
+}
+.sessionSettings {
+  display: grid;
+  gap: 12px;
+  margin: 15px 0 4px;
+}
+.sessionSettings small {
+  line-height: 1.6;
+  font-weight: 400;
+}
+.sessionSettings .pair {
+  margin: 0;
+}
+.sessionSettings .pair > label {
+  display: grid;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+.dialog .sessionSettings .field {
+  width: 100%;
+  margin: 0;
+  gap: 6px;
+}
+.factorOptions {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+}
+.factorOptions label {
+  border: var(--line);
+  border-radius: 6px;
+  padding: 11px 10px;
+  background: #fafbfe;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.factorOptions label:has(:checked) {
+  color: #2143bc;
+  border-color: #b6c6ff;
+  background: #f5f8ff;
+}
+.factorOptions label small {
+  margin-left: 5px;
+}
+.sessionDivider {
+  border-top: var(--line);
+  padding-top: 13px;
+  color: #505e75;
+  font-size: 12px;
+}
+.loginBox .params[open] {
+  padding: 15px;
+  background: #fafbfe;
+}
+.loginBox .params .sessionSettings .field:has(select) {
+  width: 100%;
+}
+.web [data-page='公共流程与状态'] .heading button {
+  font-size: 13px;
+  padding-inline: 13px;
+}
+.web [data-page='公共流程与状态'] .tabs button {
+  font-weight: 400;
+  font-size: 14px;
+}
+.web [data-page='公共流程与状态'] .tabs button[aria-selected='true'] {
+  font-weight: 600;
+}
+.web .assetTable thead tr th {
+  height: 30px;
+  padding-block: 5px;
+  font-size: 11px;
+  font-weight: 500;
+}
+.web .assetTable tr td {
+  height: 68px;
+  padding-block: 9px;
+  font-size: 13px;
+}
+.web .assetTable .assetActions button.link {
+  font-size: 13px;
+  line-height: 1.65;
+}
+.web .assetTable .bar select,
+.web .assetTable .bar input,
+.web .assetTable .bar button {
+  font-size: 13px;
+}
+.web .assetTable .bar button:not(.link) {
+  background: #edf1ff;
+  color: #40588c;
+}
+.web .assetTable .tag[data-x='检查通过'],
+.web .assetTable .tag[data-x='已启用'] {
+  color: #157453;
+  background: #e4f4ec;
+}
+.web .assetTable .tag[data-x='检查失败'],
+.web .assetTable .tag[data-x='已过期'] {
+  color: #9e3d24;
+  background: #fceee5;
+}
+.web [data-page='公共流程与状态'] .assetTable + h3 {
+  font-size: 16px;
+  margin: 20px 0 12px;
+}
+.web [data-page='公共流程与状态'] .cards button {
+  height: 122px;
+  min-height: 122px;
+  padding: 17px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #525f74;
+}
+.web [data-page='公共流程与状态'] .cards button b {
+  font-size: 28px;
+  color: #141921;
+  font-weight: 500;
+  margin-block: 10px;
+}
+.web [data-page='公共流程与状态'] .cards button b:after {
+  margin-left: 6px;
+  font-weight: 400;
+}
+.web [data-page='公共流程与状态'] .cards button:nth-child(3) b:after {
+  content: ' 项';
+}
+.web [data-page='公共流程与状态'] .cards button small {
+  font-size: 11px;
+  font-weight: 400;
+}
+.web [data-page='公共流程与状态'] .accountMaintain {
+  padding: 17px 19px;
+  margin-top: 24px;
+}
+.web [data-page='公共流程与状态'] .accountMaintain h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.loginBox .notice.recordMode {
+  background: #f6f8ff;
+  border-radius: 5px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+.loginBox .notice.recordMode label {
+  color: #151b2a;
+  cursor: pointer;
+}
+.loginBox .notice.recordMode label:has(:checked) {
+  color: #1747e4;
+}
+.loginBox .sessionDivider {
+  font-size: 13px;
+  font-weight: 600;
+  color: #171f2a;
+}
+.loginBox .field {
+  font-weight: 500;
+}
+.loginBox .inside .notice:not(.recordMode) {
+  font-size: 13px;
+  line-height: 1.65;
+  border-radius: 5px;
+  padding: 11px 15px;
+  min-height: 42px;
+}
+.loginBox .params:not([open]) {
+  margin: 14px 0 8px;
+  padding: 10px 12px;
+  border-radius: 5px;
+}
+.loginBox .dialog > footer button {
+  font-size: 13px;
+}

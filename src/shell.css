@@ -1,0 +1,844 @@
+/* Harness supplies the outer navigation. Only the two inner columns are styled here. */
+:root {
+  --blue: #154bc0;
+  --ink: #14171d;
+  --sub: #656b76;
+  --border: #e1e2e4;
+  --line: 1px solid var(--border);
+  --muted: #f6f7f9;
+}
+body {
+  color: var(--ink);
+  background: #fdfbf9;
+}
+.shell.p0 {
+  grid-template-columns: 206px minmax(0, 1fr);
+  background: #fdfbf9;
+}
+.shell.p0.fold {
+  grid-template-columns: 55px minmax(0, 1fr);
+}
+.p0 > aside {
+  padding: 0 16px;
+  background: #fdfbf9;
+  color: #191b20;
+  border-right: 1px solid #d4d5d8;
+  scrollbar-width: thin;
+}
+.p0.web > aside {
+  background: #f6f8fc;
+  color: #1c2b40;
+  padding: 0 13px;
+}
+.p0 > aside header {
+  height: 72px;
+  padding: 8px 0 0;
+  gap: 8px;
+}
+.p0.web > aside header {
+  height: 68px;
+  padding: 0;
+}
+.p0 > aside header b {
+  font-weight: 670;
+  font-size: 15px;
+  letter-spacing: 0;
+}
+.p0.web > aside header b {
+  font-size: 16px;
+}
+.p0 > aside header span {
+  background: #1149ba;
+  border-radius: 7px;
+}
+.p0 > aside header span svg {
+  width: 18px;
+  height: 18px;
+}
+.p0 > aside header button {
+  color: #464a52;
+  font: 18px Arial;
+  height: 28px;
+  min-height: 28px;
+  width: 28px;
+  border-radius: 5px;
+}
+.p0 > aside header button:hover {
+  background: #e9eef8;
+}
+.p0 > aside nav > div,
+.p0:not(.web) > aside nav > div:nth-child(n) {
+  margin: 0 0 14.5px;
+}
+.p0 > aside nav button {
+  color: inherit;
+  font-size: 14px;
+  font-weight: 550;
+  gap: 12px;
+  padding: 0 8px;
+  height: 38px;
+  min-height: 0;
+  margin: 0 0 1px;
+  line-height: 1.25;
+  border: 0;
+  border-left: 2px solid transparent;
+  background: none;
+}
+.p0:not(.web) > aside nav button:not(.section,[aria-current='true']) {
+  font-weight: 500;
+  -webkit-text-stroke: .23px;
+}
+.p0.web > aside nav button:not(.section,[aria-current='true']) {
+  -webkit-text-stroke: .12px;
+}
+.p0 > aside nav button:hover {
+  color: var(--blue);
+  background: #eef2fa;
+}
+.p0:not(.web) > aside nav button[aria-current='true'] {
+  background: none;
+  color: #1043ae;
+  border-color: #164cc1;
+  font-weight: 650;
+}
+.p0 > aside nav button.section {
+  font-family: ui-monospace, 'Noto Sans CJK SC', monospace;
+  height: 29px;
+  font-weight: 500;
+  color: #424750;
+  padding-left: 8px;
+  font-size: 10px;
+  letter-spacing: 1.1px;
+  white-space: pre;
+}
+.p0 > aside nav .section:not([aria-expanded='true']) svg {
+  transform: rotate(-90deg);
+}
+.p0 > aside nav .section svg {
+  width: 9px;
+}
+.p0 > aside nav button small {
+  font-size: 12px;
+  margin-left: auto;
+  font-weight: 400;
+  color: inherit;
+}
+.p0.web > aside nav > div {
+  margin: 0 0 11px;
+}
+.p0.web > aside nav > div:first-child {
+  margin: 5px 0 10px;
+  padding-bottom: 13px;
+  border-bottom: var(--line);
+}
+.p0.web > aside nav button {
+  font-weight: 500;
+  height: 38px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0 10px;
+}
+.shell.p0.web > aside nav button:not(.section) {
+  height: 38px;
+  margin-block: 0 1px;
+}
+.p0.web > aside nav .section {
+  font-family: inherit;
+  font-weight: 550;
+  font-size: 12px;
+  letter-spacing: 0;
+  color: #506074;
+  padding: 0 8px;
+  height: 29px;
+}
+.p0.web > aside nav .section svg {
+  width: 12px;
+}
+.p0.web > aside nav button[aria-current='true'] {
+  background: #e5ecfc;
+  border-color: #c8d3e9;
+  box-shadow: inset 2px 0 0 #134bbc;
+  font-weight: 650;
+  color: #164699;
+}
+.p0.fold > aside {
+  padding: 0 6px;
+}
+.p0.fold > aside header {
+  justify-content: center;
+}
+.p0.fold > aside nav button {
+  justify-content: center;
+  padding: 0;
+}
+.p0 main > .crumb {
+  height: 58px;
+  background: inherit;
+  border-bottom: var(--line);
+  padding: 0 44px;
+  font-size: 12px;
+  gap: 9px;
+  color: #62666e;
+  white-space: nowrap;
+}
+.p0.web main > .crumb {
+  height: 56px;
+  background: #fff;
+  padding: 0 42px 0 38px;
+  gap: 12px;
+}
+.p0 main > .crumb > b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--ink);
+  font-weight: 650;
+}
+.p0 main > .crumb .link {
+  color: inherit;
+  font-size: inherit;
+  padding: 0;
+  min-height: unset;
+  font-weight: 400;
+}
+.p0 main > .crumb button:not(.link),
+.p0 main > .crumb select {
+  min-width: 0;
+  flex: none;
+  padding: 0 10px;
+  color: #244f8d;
+  background: white;
+  height: 33px;
+  min-height: 32px;
+  font-size: 12.5px;
+  border: 1px solid #ced6e2;
+  border-radius: 5px;
+  font-weight: 500;
+}
+.p0 main > .crumb select {
+  max-width: 175px;
+  appearance: none;
+  background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 8'%3E%3Cpath d='m2 2 3 4 3-4' fill='none' stroke='%23343a43' stroke-width='1.25'/%3E%3C/svg%3E") right 10px center / 9px 8px no-repeat;
+  padding-inline: 10px 25px;
+  font-weight: 500;
+}
+.p0 main > .crumb button:hover {
+  color: #104bc1;
+  background: #eff5ff;
+}
+.p0 main > .crumb select[aria-label='切换工作区'] {
+  color: #191b1f;
+  field-sizing: content;
+  min-width: 108px;
+  font-weight: 500;
+  -webkit-text-stroke: .18px;
+  border-color: #d5d7dc;
+}
+.p0 main > .crumb select[aria-label='切换项目版本'] {
+  field-sizing: content;
+  min-width: 96px;
+  padding-right: 19px;
+  background-position: right 7px center;
+}
+.p0 main > .crumb .vlabel {
+  margin-left: 8px;
+  color: #24272c;
+}
+.p0.web main > .crumb button:not(.link) {
+  padding-inline: 13px;
+  margin-right: 6px;
+  font-weight: 550;
+}
+.p0.web main > .crumb button:not(.link) svg {
+  width: 14px;
+  height: 14px;
+}
+.p0 main > article {
+  padding: 26px 36px 44px;
+}
+.p0.web main > article {
+  padding: 26px 38px 44px;
+}
+.p0 main > .crumb + article > header.heading h1 {
+  font-size: 29px;
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.p0 article .eng {
+  display: none;
+}
+.p0 .notice {
+  padding: 9px 13px;
+  font-size: 13px;
+  color: #1b4c9a;
+  flex-wrap: wrap;
+  background: #edf3ff;
+  border: 1px solid #d5e4ff;
+  border-radius: 7px;
+  margin-bottom: 16px;
+}
+.p0 .notice span {
+  max-width: 36%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.p0 progress {
+  accent-color: #2356c5;
+  max-width: 130px;
+}
+.p0 .notice button {
+  min-height: 29px;
+  padding: 4px 10px;
+}
+.connect {
+  padding: 50px 40px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 30vh;
+}
+.p0 .heading button {
+  border-color: #d1d8e5;
+  color: #18418c;
+  font-size: 13px;
+  background: white;
+}
+.p0 .heading button.primary {
+  background: #eef4ff;
+  color: #1245a5;
+}
+.p0 .heading button:hover:not(:disabled) {
+  background: #e6f0fe;
+  border-color: #a3bbec;
+}
+.p0 .heading {
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.p0 .heading h1 {
+  white-space: nowrap;
+}
+.p0 table button.link {
+  font-size: 12px;
+}
+@media (max-width: 1150px) {
+  .shell.p0 main > .crumb {
+    padding-inline: 22px;
+    gap: 7px;
+  }
+  .shell.p0 main > article {
+    padding-inline: 22px;
+  }
+  .p0 main > .crumb select {
+    max-width: 138px;
+  }
+}
+@media (max-width: 980px) {
+  .shell.p0:not(.fold) {
+    grid-template-columns: 185px minmax(0, 1fr);
+  }
+  .shell.p0:not(.fold) > aside {
+    padding-inline: 8px;
+  }
+  .p0 main > .crumb .vlabel,
+  .p0 main > .crumb span:first-child,
+  .p0 main > .crumb span:nth-child(2) {
+    display: none;
+  }
+  .p0 main > .crumb select {
+    max-width: 112px;
+  }
+  .p0 main > .crumb {
+    flex-wrap: wrap;
+    min-height: 58px;
+    height: auto;
+    padding-block: 8px;
+  }
+  .shell.p0 main > .crumb > .link:first-of-type,
+  .shell.p0 main > .crumb > .link:first-of-type + span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .shell.p0:not(.fold) {
+    grid-template-columns: 158px minmax(0, 1fr);
+  }
+  .shell.p0 main > article {
+    padding: 18px 14px;
+  }
+  .p0 > aside header b {
+    font-size: 13px;
+  }
+  .p0 > aside header span {
+    width: 24px;
+    height: 24px;
+  }
+  .shell.p0 main > .crumb {
+    height: auto;
+    min-height: 55px;
+    padding: 10px 12px;
+    flex-wrap: wrap;
+  }
+  .p0 main > .crumb span {
+    display: none;
+  }
+}
+.pick-project {
+  margin: 9vh auto;
+  max-width: 530px;
+  padding: 30px;
+}
+.pick-project > .line {
+  margin-top: 24px;
+}
+.pick-project code {
+  display: block;
+  background: #f7f8fb;
+  border: var(--line);
+  padding: 10px;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+}
+.p0Table {
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+.p0Table > .bar {
+  margin: 0 0 14px;
+  flex-wrap: wrap;
+}
+.p0Table .bar select {
+  min-width: 130px;
+  max-width: 35%;
+}
+.p0Table th,
+.p0Table td {
+  padding: 11px 10px;
+  vertical-align: middle;
+}
+.p0Table td:nth-child(2) button {
+  white-space: normal;
+}
+.p0-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: var(--line);
+}
+.p0-tabs .tabs {
+  margin: 0;
+  border: 0;
+}
+.p0.web main > .crumb button svg {
+  display: block;
+}
+.p0 .autonomous > .heading {
+  margin: 0 0 22px;
+}
+.p0 .autonomous .auto-input {
+  padding: 17px 20px 19px;
+  border-radius: 7px;
+  margin: 0 0 17px;
+}
+.auto-input .line {
+  min-height: 23px;
+  font-size: 15px;
+}
+.auto-input .line button.link {
+  font-size: 13px;
+}
+.p0 .auto-input textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  min-height: 84px;
+  font-size: 13px;
+  padding: 12px;
+  line-height: 1.6;
+  margin: 10px 0 12px;
+}
+.auto-env {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto auto;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.auto-env label {
+  min-width: 0;
+  font-size: 12px;
+}
+.auto-env select {
+  min-width: 0;
+  width: 100%;
+  margin-top: 5px;
+}
+.p0 .auto-env button,
+.p0 .auto-env select {
+  height: 36px;
+  font-size: 13px;
+}
+.auto-input small {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.auto-input svg {
+  width: 14px;
+  height: 14px;
+}
+.autonomous > .bar {
+  margin: 14px 0;
+}
+.autonomous > .bar .query {
+  max-width: 360px;
+}
+.autonomous > .bar select {
+  width: 210px;
+  max-width: 27%;
+}
+.autonomous > .tabs {
+  margin: 0;
+  border-bottom: var(--line);
+}
+.p0 .autonomous .auto-list {
+  padding: 0;
+  overflow: hidden;
+  margin: 0;
+}
+.auto-list > .line {
+  padding: 8px 17px;
+}
+.auto-list > .line h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+.autonomous .auto-list td {
+  padding: 10px 14px;
+}
+.autonomous .auto-list td:first-child {
+  max-width: 400px;
+  width: 48%;
+}
+.autonomous .auto-list td:first-child button {
+  color: inherit;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: block;
+  text-align: left;
+}
+@media (max-width: 950px) {
+  .auto-env {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.p0.web .autonomous > .heading {
+  margin: 0 0 17px;
+  min-height: 39px;
+}
+.p0 .autonomous .auto-list table :is(td, th) {
+  height: 39px;
+  padding: 8px 16px;
+  font-size: 12px;
+  vertical-align: middle;
+  box-shadow: none;
+  border-inline: 0;
+}
+.p0 .autonomous .auto-list td:last-child {
+  text-align: right;
+}
+.p0 .autonomous .auto-list td button.link {
+  padding: 0;
+  min-height: 24px;
+  font-size: 13px;
+}
+.p0 .autonomous .auto-list td:first-child button.link {
+  color: #181e27;
+  font-weight: 600;
+}
+.shell.p0 article[data-page='业务分析']:has(.analysis-task) {
+  padding: 0 16px 32px 12px;
+}
+.analysis-task .heading {
+  margin: 9px 0 4px;
+  height: 47px;
+}
+.p0 .analysis-task .heading button:last-child {
+  color: #1d4a87;
+  background: #eef4fe;
+}
+.analysis-task .p0-tabs {
+  height: 46px;
+  gap: 9px;
+}
+.analysis-task .p0-tabs select {
+  max-width: 22%;
+  height: 32px;
+  font-size: 12px;
+}
+.analysis-task .p0-tabs .tabs button,
+.analysis-task .tabs button {
+  font-size: 13px;
+  font-weight: 550;
+  min-height: 42px;
+  padding-inline: 13px;
+}
+.analysis-task .at-context {
+  height: 60px;
+  gap: 12px;
+}
+.at-context > strong {
+  font-size: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 47%;
+}
+.analysis-task section {
+  border: var(--line);
+  border-radius: 7px;
+  background: white;
+  margin: 0 0 15px;
+  padding: 0;
+  overflow: hidden;
+}
+.analysis-task .at-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #59677f;
+  padding: 72px 20px;
+  margin-top: 18px;
+}
+.at-empty > svg {
+  width: 32px;
+  height: 32px;
+  color: #326dcb;
+}
+.analysis-task h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+}
+.at-phase,
+.at-phase > span,
+.at-stats {
+  display: flex;
+  align-items: center;
+}
+.at-phase {
+  padding: 18px 24px;
+  background: #fafbfe;
+  border-bottom: 1px solid #eff1f5;
+  gap: 9px;
+}
+.at-phase i {
+  flex: 1;
+  border-top: 1px solid #c8d3df;
+}
+.at-phase span {
+  gap: 10px;
+  white-space: nowrap;
+}
+.at-phase svg {
+  width: 21px;
+  height: 21px;
+  color: #75849f;
+}
+.at-phase .done svg {
+  color: #169466;
+}
+.at-summary > .line {
+  min-height: 110px;
+  padding: 17px 27px;
+}
+.at-summary > .line > div:first-child {
+  max-width: 42%;
+}
+.at-stats {
+  gap: 7px;
+  flex: 1;
+  justify-content: space-between;
+}
+.at-stats > div {
+  flex: 1;
+  padding: 4px 11px 4px 19px;
+  font-size: 12px;
+  color: #5a6477;
+  border-left: var(--line);
+}
+.at-stats strong {
+  display: block;
+  font: 650 23px/1.7 system-ui;
+  color: #152139;
+}
+.at-work > .tabs {
+  border-bottom: var(--line);
+  padding-inline: 8px;
+  margin: 0;
+}
+.at-split,
+.at-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 66%) minmax(0, 34%);
+}
+.at-split > div:first-child > .line {
+  padding: 12px 16px;
+}
+.at-split .query {
+  max-width: 188px;
+  height: 32px;
+}
+.p0 .at-split table :is(td, th) {
+  font-size: 13px;
+  padding: 12px 14px;
+  vertical-align: middle;
+}
+.at-split tbody tr {
+  cursor: pointer;
+}
+.at-split tr[aria-selected='true'] td {
+  background: #eff5ff;
+}
+.at-split tr[aria-selected='true'] td:first-child {
+  box-shadow: inset 3px 0 #154ab6;
+}
+.at-split progress {
+  max-width: 70px;
+  accent-color: #23a787;
+  height: 10px;
+}
+.at-detail {
+  border-left: var(--line);
+  padding: 18px;
+}
+.at-detail p {
+  color: #40614d;
+  background: #edf9f7;
+  border: 1px solid #c4eee4;
+  border-radius: 6px;
+  padding: 12px;
+  margin: 15px 0;
+}
+.at-detail .line {
+  min-height: 34px;
+}
+.at-detail .line button {
+  white-space: normal;
+  text-align: left;
+  font-weight: 500;
+}
+.at-detail > progress {
+  max-width: none;
+  width: 100%;
+}
+.analysis-task .at-loghead,
+.at-columns > section,
+.analysis-task .p0Table {
+  padding: 18px;
+}
+.at-loghead h3 {
+  padding-bottom: 14px;
+  border-bottom: var(--line);
+  margin-bottom: 14px;
+}
+.at-columns {
+  grid-template-columns: 46% 1fr;
+  gap: 16px;
+}
+.at-columns .line {
+  padding-top: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.at-chart {
+  height: 210px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-evenly;
+  border-bottom: var(--line);
+  gap: 5px;
+  margin: 18px 0 12px;
+  background: repeating-linear-gradient(
+    0deg,
+    #f3f5f8 0 1px,
+    transparent 1px 52px
+  );
+}
+.at-chart div {
+  flex: 1;
+  max-width: 28px;
+  background: #3065ca;
+  border-radius: 2px 2px 0 0;
+}
+@media (max-width: 1050px) {
+  .at-phase {
+    padding: 12px;
+    gap: 4px;
+  }
+  .at-phase span {
+    gap: 4px;
+  }
+  .at-summary > .line {
+    flex-wrap: wrap;
+  }
+  .analysis-task .p0-tabs {
+    height: auto;
+    flex-wrap: wrap;
+  }
+  .at-split {
+    grid-template-columns: 1fr;
+  }
+  .at-detail {
+    border-inline: 0;
+    border-top: var(--line);
+  }
+}
+.shell.p0
+  main
+  > article[data-page='业务分析']
+  > .analysis-task
+  > header.heading {
+  height: 46px;
+  min-height: 46px;
+  margin: 1px 0 7px;
+}
+.shell.p0
+  main
+  > article[data-page='业务分析']
+  > .analysis-task
+  > header.heading
+  h1 {
+  font-size: 28px;
+}
+.p0 .analysis-task .at-context {
+  height: 61px;
+}
+.at-split td .tag[data-x='已完成'],
+.at-context .tag[data-x='已结束'] {
+  background: #e4f6ee;
+  color: #1f805f;
+}
+
+dialog[data-dialog='操作确认'] {
+  width: min(456px, 94vw);
+}
+dialog[data-dialog='操作确认'] .dialog > header {
+  padding: 18px 22px 14px;
+}
+dialog[data-dialog='操作确认'] h2 {
+  font-size: 17px;
+  margin: 0;
+}
+dialog[data-dialog='操作确认'] .inside {
+  padding: 20px 22px;
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}

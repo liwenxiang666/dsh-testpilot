@@ -1,0 +1,289 @@
+/* Reports and overview share the frame and panels from web-overview. */
+.p0.web .wo.p4-dashboard {
+  margin-right: 4px;
+  --sub: #666f7e;
+  --ink: #131921;
+  --blue: #0f46c5;
+}
+.p4-dashboard .p4-sep {
+  display: inline-block;
+  vertical-align: middle;
+  width: 2px;
+  height: 2px;
+  margin: 0 5px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.p0.web .wo.p4-dashboard .heading h1 {
+  font-size: 29px;
+  line-height: 36px;
+}
+.p0.web .wo.p4-dashboard .heading:has(.wo-range) {
+  margin-bottom: 19px;
+}
+.p0.web .p4-dashboard .heading p,
+.p0.web .p4-dashboard .wo-days button small,
+.p0.web .p4-dashboard .wo-score,
+.p0.web .p4-dashboard .wo-dist b,
+.p0.web:not(.report) .p4-dashboard .wo-cards strong {
+  font-family: Arial, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.p0.web .p4-dashboard .heading p {
+  letter-spacing: 0.3px;
+}
+.p4-dashboard .p4-range {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.p0.web .p4-dashboard .p4-range select {
+  padding-left: 30px;
+}
+.p4-dashboard .p4-range > svg {
+  position: absolute;
+  left: 10px;
+  color: #808b9c;
+  pointer-events: none;
+  height: 14px;
+  width: 14px;
+}
+.p0.web .p4-dashboard :is(.heading, .wo-tools) select {
+  appearance: none;
+  padding-right: 27px;
+  background: white
+    url("data:image/svg+xml,%3Csvg width='10' height='6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23697483' stroke-width='1'/%3E%3C/svg%3E")
+    no-repeat right 10px center;
+  font-size: 13px;
+  border-radius: 5px;
+}
+.p0.web .p4-dashboard .heading select {
+  height: 35px;
+  min-height: 35px;
+}
+.p0.web .p4-dashboard .wo-range button {
+  padding-inline: 12px;
+}
+.p0.web .p4-dashboard .heading button:not([aria-selected]) {
+  padding-inline: 13px;
+}
+.p0.web .p4-dashboard .wo-days button {
+  min-width: 0;
+}
+.p0.web .p4-dashboard .wo-days button em {
+  font:
+    500 12px/1.3 Arial,
+    sans-serif;
+}
+.p0.web .p4-dashboard .wo-split:first-of-type {
+  align-items: stretch;
+}
+.p0.web .p4-dashboard .wo-split .wo-records header {
+  padding: 0 12px;
+}
+.p0.web .p4-dashboard .wo-split .wo-records .tag {
+  padding: 2px 9px;
+}
+.p0.web .p4-dashboard .wo-split .wo-records td:nth-child(4) {
+  font-family: Arial, system-ui, sans-serif;
+}
+.p0.web .p4-dashboard .wo-score {
+  margin-top: 16px;
+}
+.p0.web .p4-dashboard .wo-flags .wo-line {
+  font-size: 13px;
+}
+.p0.web .p4-dashboard .wo-records .p3-pages {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.p0.web .p4-dashboard .wo-records .p3-pages :is(input, select) {
+  width: 64px;
+  height: 34px;
+  padding-block: 3px;
+}
+.p0.web.report .p4-dashboard .wo-trend {
+  min-height: 200px;
+}
+.p0.web.report .p4-dashboard .wo-trend > div:first-child strong {
+  font:
+    700 clamp(31px, 4.8cqw, 57px) / 1.15 Arial,
+    sans-serif;
+  letter-spacing: -1.5px;
+}
+.p0.web.report .p4-dashboard .wo-trend > div:last-child > svg {
+  height: 141px;
+  margin-top: -7px;
+  overflow: visible;
+}
+.p0.web .p4-dashboard .p4-trend-hit {
+  cursor: pointer;
+  outline: 0;
+}
+.p0.web .p4-dashboard .p4-trend-hit:is(:hover, :focus) circle:nth-of-type(2) {
+  fill: #2056cf;
+}
+.p0.web .p4-dashboard .p4-trend-hit text {
+  font-size: 11px;
+  font-weight: 600;
+  pointer-events: none;
+}
+.p0.web .p4-dashboard .p4-trend-tip {
+  pointer-events: none;
+}
+.p0.web .p4-dashboard .wo-records .tag {
+  text-align: center;
+}
+.p0.web .p4-dashboard .wo-records td:last-child .link + .link {
+  margin-left: 12px;
+}
+.p0.web .p4-dashboard .wo-records tr:hover td {
+  background: #f7faff;
+}
+.p0.web .p4-dashboard .wo-records .wo-trim {
+  line-height: 19px;
+}
+.p0.web .p4-dashboard .wo-records td:first-child .wo-trim {
+  -webkit-text-stroke: 0.12px;
+}
+.p0.web .p4-dashboard .wo-records td:last-child .link {
+  padding: 0;
+  font-size: 13px;
+}
+.p0.web.report .p4-dashboard .wo-tools .query {
+  width: 24.3%;
+}
+.p0.web.report .p4-dashboard .reportsMenu {
+  position: relative;
+}
+.p0.web.report .p4-dashboard .reportsMenu div {
+  top: calc(100% + 9px);
+  right: 0;
+  min-width: 171px;
+}
+.p0.web.report .p4-dashboard .reportsMenu summary {
+  cursor: pointer;
+}
+.p0.web.report .p4-dashboard .wo-records table {
+  table-layout: fixed;
+  min-width: 960px;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(1) {
+  width: 25.5%;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(2) {
+  width: 9.4%;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(3) {
+  width: 8.9%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(4) {
+  width: 7.8%;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(5) {
+  width: 7.7%;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(6) {
+  width: 8.2%;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(7) {
+  width: 12.5%;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(8) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(9) {
+  width: 130px;
+}
+.p0.web.report .p4-dashboard .wo-records td .wo-trim {
+  max-width: 100%;
+}
+.p0.web.report .p4-dashboard .wo-records td:nth-child(7) {
+  font-family: ui-monospace, monospace;
+}
+.p0.web.report .p4-dashboard .wo-records td:nth-child(8) {
+  font-family: Arial, system-ui, sans-serif;
+}
+.p0.web.report .p4-dashboard .wo-records .wo-tabs {
+  gap: 20px;
+}
+@container (max-width:1080px) {
+  .p0.web.report .p4-dashboard .wo-records tr > * {
+    padding-inline: 6px;
+  }
+  .p0.web.report .p4-dashboard .wo-records td:nth-child(7) {
+    font-size: 12px;
+  }
+  .p0.web.report .p4-dashboard .wo-records tr > *:nth-child(9) {
+    width: 118px;
+  }
+}
+@container (max-width:780px) {
+  .p0.web .p4-dashboard .heading .line {
+    flex-wrap: wrap;
+  }
+  .p0.web .p4-dashboard .wo-split .wo-records table {
+    min-width: 610px;
+  }
+  .p0.web .p4-dashboard .wo-records .wo-tabs {
+    gap: 12px;
+  }
+}
+.p0.web.report article:has(> .p4-dashboard) .p4-dashboard .heading {
+  margin-bottom: 20px;
+}
+.p0.web .p4-dashboard .wo-split .wo-records header button {
+  font-size: 13px;
+  min-width: 82px;
+}
+.p0.web:not(.report) .p4-dashboard .wo-cards strong {
+  font-size: 29.5px;
+  letter-spacing: 0.2px;
+}
+.p0.web .p4-dashboard .wo-dist b {
+  font-size: 31px;
+  letter-spacing: 0.2px;
+}
+.p0.web .p4-dashboard .wo-dist button {
+  font-size: 13px;
+  min-height: 31px;
+}
+.p0.web.report .p4-dashboard .wo-trend > div:last-child > svg {
+  margin-top: -6px;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(1) {
+  width: 25.7%;
+}
+.p0.web.report .p4-dashboard .wo-records tr > *:nth-child(7) {
+  width: 12.6%;
+}
+.p0.web.report .p4-dashboard .wo-records td:nth-child(3) {
+  font-size: 13px;
+}
+.p0.web.report .p4-dashboard .wo-records .wo-tabs {
+  gap: 22px;
+}
+.p0.web .p4-dashboard .p4-trend-hit:is(:hover, :focus) circle:nth-of-type(2) {
+  fill: white;
+}
+.p0.web .p4-dashboard .wo-trend .p4-trend-hit text {
+  font-family: Arial, sans-serif;
+}
+.p0.web .p4-dashboard .wo-split .wo-records td:nth-child(4) {
+  font-size: 13px;
+}
+.p0.web .p4-dashboard .wo-records .tag {
+  padding-inline: 10px;
+}
+.p0.web .p4-dashboard .wo-stack {
+  margin-top: 10px;
+}
+@container (max-width:1030px) {
+  .p0.web .p4-dashboard .wo-split .wo-records table {
+    min-width: 560px;
+  }
+}
